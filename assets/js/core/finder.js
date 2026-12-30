@@ -436,7 +436,7 @@ function initializeFinder({ body, homeScreen, homeIndicator, menuAppName, appWin
 
     // Root Documents items
     const rootPortfolioItems = [
-        { name: "Experience", kind: "folder", folderId: "experience", meta: "Folder · Career Timeline", date: "Oct 2026", size: "4 items" },
+        { name: "Experience", kind: "folder", folderId: "experience", meta: "Folder · Career Timeline", date: "Oct 2026", size: "7 items" },
         { name: "Skills", kind: "folder", folderId: "skills", meta: "Folder · Technology & Tools", date: "Oct 2026", size: "6 folders" },
         { name: "Education", kind: "folder", folderId: "education", meta: "Folder · Degrees & Schools", date: "Oct 2026", size: "2 items" },
         { name: "Certifications", kind: "folder", folderId: "certifications", meta: "Folder · Verified Credentials", date: "Oct 2026", size: "3 items" },
@@ -967,7 +967,7 @@ function initializeFinder({ body, homeScreen, homeIndicator, menuAppName, appWin
             items = [
                 { name: "Resume", extension: "pdf", kind: "file", fileType: "pdf", isResume: true, meta: "PDF Document", date: "Today, 8:40 PM", size: "123 KB" },
                 { name: "About Me", extension: "rtf", kind: "file", fileType: "document", isAbout: true, meta: "Rich Text Document", date: "Today, 8:38 PM", size: "4 KB" },
-                { name: "Experience", kind: "folder", folderId: "experience", meta: "Folder", date: "Today, 8:35 PM", size: "4 items" },
+                { name: "Experience", kind: "folder", folderId: "experience", meta: "Folder", date: "Today, 8:35 PM", size: "7 items" },
                 { name: "Certifications", kind: "folder", folderId: "certifications", meta: "Folder", date: "Today, 8:30 PM", size: "3 items" }
             ];
             title = "Recents";

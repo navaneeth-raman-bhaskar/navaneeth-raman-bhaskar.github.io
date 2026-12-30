@@ -23,7 +23,7 @@ function initializeTextEdit({ openApp }) {
                     <div class="textedit-about-bio">
                         <span class="textedit-kicker">ABOUT ME · RICH TEXT DOCUMENT</span>
                         <h1 class="textedit-hero-title">Navaneeth V</h1>
-                        <p class="textedit-role-badge">VP (Technical Lead) at Agribazaar</p>
+                        <p class="textedit-role-badge">Senior Technology Manager at Unstop</p>
                     </div>
                     <div class="textedit-avatar-wrap">
                         <img src="./assets/images/dp.webp" alt="Navaneeth V" class="textedit-avatar" />
@@ -31,43 +31,47 @@ function initializeTextEdit({ openApp }) {
                 </header>
 
                 <p class="textedit-lead">
-                    I build scalable applications and backend platforms with thoughtful architecture and clear design.
-                    My work spans engineering leadership, microservices, payment systems, and real-time platforms.
+                    I’m a hands-on technology leader with 9+ years of experience building scalable backend systems
+                    and microservices across agritech and fintech. I’ve architected auction and payment platforms
+                    processing ₹357B+ in transactions for more than 200K customers, and I now lead product development
+                    that includes agentic AI and RAG-powered experiences.
                 </p>
 
                 <div class="textedit-facts-grid">
                     <section class="textedit-fact-card">
                         <span class="textedit-fact-label">ROLE</span>
-                        <strong>Technical Leadership</strong>
-                        <small>Leading engineering teams and technical strategy</small>
+                        <strong>Senior Technology Manager</strong>
+                        <small>Leading product development and engineering at Unstop</small>
                     </section>
                     <section class="textedit-fact-card">
                         <span class="textedit-fact-label">FOCUS</span>
-                        <strong>Backend Architecture</strong>
-                        <small>Reliable, secure systems built to scale</small>
+                        <strong>Backend, Fintech &amp; AI</strong>
+                        <small>Scalable services, payment systems, and AI experiences</small>
                     </section>
                     <section class="textedit-fact-card">
                         <span class="textedit-fact-label">EXPERIENCE</span>
-                        <strong>Production Platforms</strong>
-                        <small>Payments, bidding, and data services</small>
+                        <strong>₹357B+ processed</strong>
+                        <small>Auction and payment platforms serving 200K+ customers</small>
                     </section>
                 </div>
 
                 <section class="textedit-story-section">
                     <h2>What I do</h2>
                     <p>
-                        I work across architecture and delivery: shaping technical direction, mentoring engineers,
-                        and building services that hold up under real production demands. I care about maintainable code,
-                        practical design patterns, and making complex systems easier for teams to evolve.
+                        I work across architecture and delivery: setting technical direction, mentoring teams, and
+                        building reliable products. At Unstop, I lead platform evolution, including agentic AI and
+                        RAG-powered experiences, while improving security and modernizing systems. Earlier, I led
+                        engineering teams and built real-time auction, payment, and agritech platforms. I stay hands-on
+                        with architecture, code reviews, performance, and security.
                     </p>
                 </section>
 
                 <section class="textedit-skills-section">
                     <h3>Core Technical Expertise</h3>
                     <div class="textedit-tags-cloud">
-                        <span>PHP</span><span>Node.js</span><span>Laravel</span><span>Microservices</span>
-                        <span>Payments</span><span>System Design</span><span>MySQL</span><span>Redis</span>
-                        <span>AWS</span><span>Docker</span>
+                        <span>PHP</span><span>Node.js</span><span>Python</span><span>TypeScript</span>
+                        <span>Laravel</span><span>Microservices</span><span>System Design</span><span>RAG &amp; AI Agents</span>
+                        <span>Payments</span><span>Redis</span><span>AWS</span><span>Docker</span>
                     </div>
                 </section>
             </article>
